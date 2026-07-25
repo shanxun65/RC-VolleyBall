@@ -1,0 +1,34 @@
+# Local agent and editor state
+/.agents/
+/.codex/
+/.vscode/
+/.idea/
+*.code-workspace
+
+# Keil and EIDE user state
+/MDK-ARM/*.uvguix.*
+/MDK-ARM/.eide/.eide.usr.ctx.json
+/MDK-ARM/JLinkLog.txt
+/MDK-ARM/JLinkSettings.ini
+/MDK-ARM/Packs_*.htm
+/MDK-ARM/*.lst
+
+# Keil build output
+/MDK-ARM/build/
+/MDK-ARM/H723VGT6_Demo/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.dep
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+Thumbs.db
+/tmp_motor_manual.txt
