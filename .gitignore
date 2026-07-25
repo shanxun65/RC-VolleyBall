@@ -1,0 +1,29 @@
+# Local editor and agent state
+/.agents/
+/.codex/
+/.vscode/
+/.idea/
+*.code-workspace
+
+# Bundled third-party desktop tools
+/H723VGT6_Shoot/Unitree Motor debugging assistant/
+
+# Keil and EIDE user state
+**/MDK-ARM/*.uvguix.*
+**/MDK-ARM/.cmsis/
+**/MDK-ARM/.eide/.eide.usr.ctx.json
+**/MDK-ARM/.vscode/*.lock
+**/MDK-ARM/JLinkLog.txt
+**/MDK-ARM/JLinkSettings.ini
+**/MDK-ARM/Packs_*.htm
+**/MDK-ARM/*.lst
+
+# Keil build output
+**/MDK-ARM/build/
+**/MDK-ARM/H723VGT6_Demo/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+Thumbs.db

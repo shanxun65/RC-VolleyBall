@@ -1,0 +1,48 @@
+# Local agent and task metadata
+/.agents/
+/.codex/
+/.trellis/
+/CHANGE_REVIEW.patch
+
+# Bundled tools and duplicate archives
+/H723VGT6_Demo.zip
+/maita/*
+!/maita/伺服电机控制协议V4.3--中文版.pdf
+*.zip
+
+# The project links one Cortex-M7 DSP library; other CMSIS-DSP targets,
+# examples, tests, and prebuilt libraries are not part of this firmware.
+/H723VGT6_Demo/Drivers/CMSIS/DSP/**
+!/H723VGT6_Demo/Drivers/CMSIS/DSP/Lib/
+!/H723VGT6_Demo/Drivers/CMSIS/DSP/Lib/ARM/
+!/H723VGT6_Demo/Drivers/CMSIS/DSP/Lib/ARM/arm_cortexM7lfsp_math.lib
+
+# IDE and machine-local settings
+.vscode/
+.settings/
+.eide/
+*.uvguix.*
+*.lock
+
+# Keil build output
+**/MDK-ARM/H723VGT6_Demo/
+*.axf
+*.build_log.htm
+*.crf
+*.d
+*.dep
+*.hex
+*.lnp
+*.lst
+*.map
+*.o
+*.Bak
+JLinkLog.txt
+JLinkSettings.ini
+Packs_*.htm
+
+# Generic logs and temporary files
+*.log
+*.tmp
+*.temp
+*~
